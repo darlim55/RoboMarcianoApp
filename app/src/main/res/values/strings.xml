@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">RoboMarciano</string>
+    <string name="enviar">Enviar</string>
+    <string name="digite_sua_mensagem">Digite sua mensagem</string>
+    <string name="resposta_aparecer_aqui">Resposta aparecerá aqui</string>
+    <string name="teste">Resposta aparecerá aqui</string>
+    <string name="voltar">Voltar</string>
+    <string name="converse_com_o_rob_marciano">Converse com o Robô Marciano</string>
+    <string name="digite_sua_mensagem_aqui">Digite sua mensagem aqui...</string>
+</resources>
